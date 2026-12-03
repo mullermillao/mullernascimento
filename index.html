@@ -707,6 +707,7 @@ button.menu-item:active { color: var(--cinza-claro); }
   .footer-cases:hover::after, .footer-cases:focus-visible::after { transform: scaleX(1); }
 }
 @media (max-width: 600px) {
+  .footer-links { align-self: stretch; }
   .footer-cases { display: flex; align-items: center; justify-content: space-between; width: 100%; font-size: 18px; line-height: 40px; }
   .footer-cases-chevron { display: block; flex: none; transition: transform .25s ease; }
   .footer-cases[aria-expanded="true"] .footer-cases-chevron { transform: rotate(180deg); }
