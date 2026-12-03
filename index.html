@@ -693,6 +693,7 @@ button.menu-item:active { color: var(--cinza-claro); }
   color: #ffffff; cursor: pointer; text-align: left; width: fit-content;
 }
 .footer-cases:hover { color: var(--cinza-claro); }
+.footer-cases:active { color: var(--cinza); }
 .footer-cases-chevron { display: none; }
 .footer-cases-sub { display: none; }
 @media (min-width: 601px) {
@@ -706,10 +707,10 @@ button.menu-item:active { color: var(--cinza-claro); }
   .footer-cases:hover::after, .footer-cases:focus-visible::after { transform: scaleX(1); }
 }
 @media (max-width: 600px) {
-  .footer-cases { font-size: 18px; line-height: 40px; }
-  .footer-cases-chevron { display: inline-block; margin-left: 8px; vertical-align: 2px; transition: transform 200ms ease-out; }
-  .footer-cases.aberto .footer-cases-chevron { transform: rotate(180deg); }
-  .footer-cases-sub { flex-direction: column; padding-left: 16px; }
+  .footer-cases { display: flex; align-items: center; justify-content: space-between; width: 100%; font-size: 18px; line-height: 40px; }
+  .footer-cases-chevron { display: block; flex: none; transition: transform .25s ease; }
+  .footer-cases[aria-expanded="true"] .footer-cases-chevron { transform: rotate(180deg); }
+  .footer-cases-sub { flex-direction: column; padding-left: 24px; }
   .footer-cases-sub.aberto { display: flex; }
   .footer-cases-sub a { font-size: 16px; line-height: 40px; color: #ffffff; text-decoration: none; }
   .footer-cases-sub a:hover { color: var(--cinza-claro); }
@@ -744,7 +745,7 @@ button.menu-item:active { color: var(--cinza-claro); }
   <nav class="footer-links">
     <span>Home</span>
     <button class="footer-cases" id="footer-cases" aria-expanded="false" aria-controls="footer-cases-sub">
-      <span>Cases</span><svg class="footer-cases-chevron" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      <span>Cases</span><svg class="footer-cases-chevron" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
     </button>
     <div class="footer-cases-sub" id="footer-cases-sub">
       <a href="/app-fitness">Gymbro app</a>
