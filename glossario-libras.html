@@ -1026,6 +1026,7 @@ document.querySelectorAll('.reveal').forEach((el) => observador.observe(el));
   .footer-cases { display: inline-flex; align-items: center; gap: 8px; font-size: 18px; line-height: 40px; }
   .footer-cases-chevron { display: block; flex: none; transition: transform .25s ease; }
   .footer-cases[aria-expanded="true"] .footer-cases-chevron { transform: rotate(180deg); }
+  .footer-cases-chevron, .menu-cases-chevron { translate: 0 1px; }
   .footer-cases-sub { flex-direction: column; padding-left: 24px; }
   .footer-cases-sub.aberto { display: flex; }
   .footer-cases-sub a { font-size: 16px; line-height: 40px; color: #ffffff; text-decoration: none; }
